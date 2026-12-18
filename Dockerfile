@@ -3,7 +3,7 @@ ARG BCI_BUILD_IMAGE=registry.suse.com/bci/bci-base:16.1
 ARG BCI_NANO_IMAGE=registry.suse.com/bci/bci-nano:16.0
 ARG BCI_RUNTIME_IMAGE=registry.suse.com/bci/bci-minimal:16.1@sha256:0b73e52b1aa06a134f58ae3608033c14ba39ba2ebb276fc436d713ebdf194f0b
 ARG GO_IMAGE=rancher/hardened-build-base:v1.27.5b1
-ARG CNI_IMAGE_VERSION=v1.10.0-build20261209
+ARG CNI_IMAGE_VERSION=v1.10.0-build20261217
 ARG CNI_IMAGE=rancher/hardened-cni-plugins:${CNI_IMAGE_VERSION}
 ARG GOEXPERIMENT=boringcrypto
 # These are all tracked in upstreams metadata.mk file. UpdateCLI will automatically update these values based on the selected Calico TAG.
