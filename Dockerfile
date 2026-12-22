@@ -2,7 +2,7 @@ ARG BCI_BUILD_IMAGE=registry.suse.com/bci/bci-base:16.1
 # Only used for envoy-gateway and envoy-ratelimit
 ARG BCI_NANO_IMAGE=registry.suse.com/bci/bci-nano:16.0
 ARG BCI_RUNTIME_IMAGE=registry.suse.com/bci/bci-minimal:16.1@sha256:0463d40baf4e8ff84f9a623f16c990e875e05e1430ffb36eefa6f6acc519a7a8
-ARG GO_IMAGE=rancher/hardened-build-base:v1.27.5b1
+ARG GO_IMAGE=rancher/hardened-build-base:v1.27.5b2
 ARG CNI_IMAGE_VERSION=v1.10.0-build20261217
 ARG CNI_IMAGE=rancher/hardened-cni-plugins:${CNI_IMAGE_VERSION}
 ARG GOEXPERIMENT=boringcrypto
